@@ -16,6 +16,13 @@ and share a link to view them.
 - TTL expiry
 - View count limits
 
+## Assignment Submission
+
+This project was deployed using the official Vercel KV Redis starter template
+as part of the take-home assignment.
+
+Deployment and Redis integration completed successfully.
+
 ## Persistence
 Redis is used as the persistence layer to support serverless deployment.
 
